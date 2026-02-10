@@ -33,7 +33,7 @@
         base {
             display-name = "BASE";
             bindings = <
-&kp GRAVE  &mt ESCAPE Q  &kp W  &kp D  &kp F  &kp K  &kp J  &kp U  &kp R  &kp L  &kp SEMI  &kp BACKSLASH  &sl SYM  &hm LEFT_SHIFT A  &hm LEFT_ALT S  &hm LEFT_WIN E  &hm LCTRL T  &kp G  &kp Y  &hm RCTRL N  &hm RIGHT_WIN I  &hm RIGHT_ALT O  &hm RIGHT_SHIFT H  &kp SQT  &caps_word  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp P  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp MINUS  &lt NUMS DELETE  &kp TAB  &lt QUIK SPACE  &kp BSPC  &kp RET  &trans
+&kp GRAVE  &mt ESCAPE Q  &kp W  &kp D  &kp F  &kp K  &kp J  &kp U  &kp R  &kp L  &kp SEMI  &kp BACKSLASH  &sl SYM  &hm LEFT_SHIFT A  &hm LEFT_ALT S  &hm LEFT_WIN E  &hm LCTRL T  &kp G  &kp Y  &hm RCTRL N  &hm RIGHT_WIN I  &hm RIGHT_ALT O  &hm RIGHT_SHIFT H  &kp SQT  &caps_word  &kp Z  &kp X  &kp C  &kp V  &kp B  &kp P  &kp M  &kp COMMA  &kp DOT  &kp FSLH  &kp MINUS  &lt NUMS DELETE  &kp TAB  &lt QUIK SPACE  &kp BSPC  &kp RET  &mo NAV
             >;
         };
 
@@ -54,7 +54,7 @@
         quik {
             display-name = "QUIK";
             bindings = <
-&kp LA(TAB)  &kp LC(S)  &kp PAGE_DOWN  &kp UP_ARROW  &kp PG_UP  &kp ESCAPE  &kp HOME  &kp END  &kp LC(P)  &kp LS(LC(P))  &trans  &to GAME  &kp LC(GRAVE)  &kp LC(SLASH)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LC(D)  &trans  &kp RCTRL  &kp LEFT_GUI  &kp RIGHT_ALT  &kp RSHIFT  &sl NAV  &kp LS(LG(S))  &kp LC(A)  &kp LC(X)  &mt LC(LS(C)) LC(C)  &mt LS(LC(V)) LC(V)  &mt LC(Y) LC(Z)  &kp LC(F)  &kp LC(H)  &kp F2  &trans  &trans  &tog WORK  &trans  &trans  &trans  &trans  &mkp RCLK  &trans
+&kp LA(TAB)  &kp LC(S)  &kp PAGE_DOWN  &kp UP_ARROW  &kp PG_UP  &kp ESCAPE  &kp HOME  &kp END  &kp LC(P)  &kp LS(LC(P))  &trans  &to GAME  &kp LC(GRAVE)  &kp LC(SLASH)  &kp LEFT_ARROW  &kp DOWN_ARROW  &kp RIGHT_ARROW  &kp LC(D)  &trans  &kp RCTRL  &kp LEFT_GUI  &kp RIGHT_ALT  &kp RSHIFT  &trans  &kp LS(LG(S))  &kp LC(A)  &kp LC(X)  &mt LC(LS(C)) LC(C)  &mt LS(LC(V)) LC(V)  &mt LC(Y) LC(Z)  &kp LC(F)  &kp LC(H)  &kp F2  &trans  &trans  &tog WORK  &trans  &trans  &trans  &trans  &mkp RCLK  &trans
             >;
         };
 
@@ -75,7 +75,7 @@
         nav {
             display-name = "NAV";
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &studio_unlock  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans  &kp LG(ESCAPE)  &kp LG(LEFT)  &kp LG(LC(UP))  &kp LG(RIGHT)  &kp LG(PG_UP)  &kp LG(LS(RIGHT))  &bt BT_CLR  &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4  &kp LG(F)  &kp LG(LC(LEFT))  &kp LG(LC(DOWN))  &kp LG(LC(RIGHT))  &kp LG(UP)  &kp LG(DOWN)  &trans  &studio_unlock  &trans  &trans  &trans  &trans  &kp LG(BACKSPACE)  &kp LG(R)  &kp LG(TAB)  &kp LG(GRAVE)  &kp LG(PG_DN)  &kp LG(LS(LEFT))  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
